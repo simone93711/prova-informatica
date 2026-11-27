@@ -1,0 +1,1 @@
+I tipi primitivi sono solo 7 (string, number, boolean, undefined, null, symbol, bigint)

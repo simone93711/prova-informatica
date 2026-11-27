@@ -1,0 +1,8 @@
+FALSY
+
+• false
+• 0
+• "" (stringa vuota)
+• null
+• undefined
+• NaN
